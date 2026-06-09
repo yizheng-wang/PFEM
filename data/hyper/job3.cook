@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J c_3
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.c_3
+#SBATCH -e stderr.c_3
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+
+python data_generate_cook.py --geom_seed 3  --out cook_random_dataset_3

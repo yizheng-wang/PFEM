@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J 1
+#SBATCH -p cnall
+#SBATCH -N 1   
+#SBATCH -o stdout.%j
+#SBATCH -e stderr.%j
+#SBATCH --no-requeue
+#SBATCH --ntasks-per-node=56
+
+python test.py 

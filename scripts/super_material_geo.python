@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J geo_mater
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.geo_mater
+#SBATCH -e stderr.geo_mater
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_elas_PINO_transolver.py

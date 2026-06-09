@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH -J L6_S64
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.L6_S64
+#SBATCH -e stderr.L6_S64
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_elas_PINO_transolver.py \
+--n_layers 6 \
+--slice_num 64 \
+--out_dir results_pino_transolver_L6_S64

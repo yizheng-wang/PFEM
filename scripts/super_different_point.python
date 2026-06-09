@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J diff_p
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.diff_p
+#SBATCH -e stderr.diff_p
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_elas_PINO_transolver_different_points.py

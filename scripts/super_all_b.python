@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J all
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.geomatb
+#SBATCH -e stderr.geomatb
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_elas_PINO_transolver_all_b.py

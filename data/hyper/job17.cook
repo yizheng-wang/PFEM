@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J 17
+#SBATCH -p cnall
+#SBATCH -N 1   
+#SBATCH -o stdout.%j
+#SBATCH -e stderr.%j
+#SBATCH --no-requeue
+#SBATCH --ntasks-per-node=56
+
+python data_generate_cook.py --geom_seed 17  --out cook_random_dataset_17

@@ -1,0 +1,13 @@
+#!/bin/bash
+#SBATCH -J L3_S32
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.L3_S32
+#SBATCH -e stderr.L3_S32
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_elas_PINO_transolver.py \
+--n_layers 3 \
+--slice_num 32 \
+--out_dir results_pino_transolver_L3_S32

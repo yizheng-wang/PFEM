@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J b_trans_o
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.b_trans_o 
+#SBATCH -e stderr.b_trans_o
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_hyper_PINO_transolver_quad_onecycle.py

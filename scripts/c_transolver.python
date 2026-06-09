@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J c_transolver
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.c_transolver
+#SBATCH -e stderr.c_transolver
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_cook_PINO_transolver_quad.py

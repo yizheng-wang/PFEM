@@ -1,0 +1,10 @@
+#!/bin/bash
+#SBATCH -J b_fno
+#SBATCH -p a01
+#SBATCH -N 1
+#SBATCH -o stdout.b_fno
+#SBATCH -e stderr.b_fno
+#SBATCH --no-requeue
+#SBATCH --gres=gpu:1 #根据需要设置，只使用CPU此行省略
+ 
+python exp_hyper_PINO_fno_quad.py
